@@ -5,7 +5,7 @@ import time
 import concurrent.futures
 import threading
 
-API_KEY = "AIzaSyDPMciEPIuGFyXN4p7k74sG15vjhDu4ydk"
+API_KEY = ""
 
 INPUT_FOLDER = "splited_data_unlabaled"
 OUTPUT_FOLDER = "splited_data_labaled"
